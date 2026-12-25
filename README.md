@@ -99,6 +99,3 @@ The generator applies a sine at each frequency of a sweep to the circuit input. 
 
 Atamnia Mondher
 
-## Author
-
-Your name
